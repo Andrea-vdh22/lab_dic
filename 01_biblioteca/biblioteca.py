@@ -78,4 +78,17 @@ if __name__ == "__main__":
     inexistente = biblioteca.buscar_por_titulo("Título que no existe")
     print("g) Busqueda inexistente es None:", inexistente is None)
 
-
+    def listar_disponibles(self):
+        disponibles = []
+        for libro in self.libros:
+            if libro._disponible == True:
+                disponibles.append(libro)
+        return disponibles
+    
+    def prestar_por_tìtulo(tìtulo):
+        libro = self.buscar_por_titulo(tìtulo)
+        if libro is None:
+            return False
+        if libro.prestar() == True:
+            return True
+        return False
