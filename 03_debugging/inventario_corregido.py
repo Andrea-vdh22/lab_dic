@@ -1,4 +1,4 @@
-"""Crea aquí una versión propia corregida después de depurar con VS Code."""
+"""Crea aquí una versión propia corregida después de depurar con VS Code"""
 
 class Articulo:
     def __init__(self, nombre, stock):
