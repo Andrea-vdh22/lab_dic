@@ -1,5 +1,7 @@
-"""Crea aquí una versión propia corregida después de depurar con VS Code"""
+"""Actividad: diagnostica con breakpoint y variables; NO MODIFIQUES este archivo.
 
+El programa corre, pero produce un resultado incorrecto cuando hay stock 0.
+"""
 class Articulo:
     def __init__(self, nombre, stock):
         self.nombre = nombre
